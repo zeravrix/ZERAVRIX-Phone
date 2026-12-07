@@ -6,7 +6,7 @@
 
 ### High-Performance Manga, Manhwa, and Comics Reader for Android
 
-[![Official Website](https://img.shields.io/badge/Website-zeravrix.pages.dev-0066FF.svg?style=flat)](https://zeravrix.pages.dev/)
+[![Official Website](https://img.shields.io/badge/Website-zeravrix.dev-0066FF.svg?style=flat)](https://zeravrix.dev/)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84.svg?style=flat&logo=android)](https://github.com/zeravrix/ZERAVRIX-Phone)
 [![Engine](https://img.shields.io/badge/Engine-Native%20%2B%20Universal%20Extensions-blue.svg?style=flat)](https://github.com/zeravrix/ZERAVRIX-Phone)
 [![License](https://img.shields.io/badge/License-GPLv3-green.svg?style=flat)](LICENSE)
@@ -16,7 +16,7 @@
 
 ZERAVRIX Phone delivers an ultra-fast, smooth, and unified reading experience for manga, manhwa, manhua, and comics on Android. Built on modern Android architecture with Material Design 3, it combines the speed and battery efficiency of native source parsers with the boundless ecosystem of universal community extensions.
 
-[Official Website](https://zeravrix.pages.dev/) &bull; [Download Latest APK](https://github.com/zeravrix/ZERAVRIX-Phone/releases) &bull; [Specifications](#specifications) &bull; [Key Capabilities](#key-capabilities) &bull; [Architecture](#architecture) &bull; [Building from Source](#building-from-source)
+[Official Website](https://zeravrix.dev/) &bull; [Download Latest APK](https://github.com/zeravrix/ZERAVRIX-Phone/releases) &bull; [Specifications](#specifications) &bull; [Key Capabilities](#key-capabilities) &bull; [Architecture](#architecture) &bull; [Building from Source](#building-from-source)
 
 </div>
 
